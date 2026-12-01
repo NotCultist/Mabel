@@ -25,7 +25,11 @@ h2 {
     font-weight: bold;
 }
 
+.main{
+    background-color: rgba(240, 248, 255, 0.52)
+}
 
+/* --------- Flex stuff -------*/
 .flex-container {
     display: flex; /* flex boxes let me scale and organize my elements for more than one type of screen */
 }
@@ -34,7 +38,10 @@ h2 {
 }
 .flex-container div {
     background-color: aliceblue;
+    text-align: center
 }
+
+/* --------- end of flex -------*/
 
 /* Stat Table style*/
 .stats{
