@@ -4,33 +4,49 @@
         <meta charset="UTF-8" />
         <title>Mabel-home-page</title>
         <link rel ="icon" type="image/png" href="images/fabicon.png">
+        <link rel ="icon" type="image/png" href="images/fabicon.png">
+        
+        <style>
+            .flex-container{
+                display: flex
+            }
+            
+            .flex-container div{
+                background-color: aliceblue
+            }
+            
+            .stats{
+                text-align: center;
+                border-collapse: collapse;
+            }
+            
+            .stats th,td{
+                border: 1px solid black;
+                border-collapse: collapse;
+            }
+        </style>
     </head>
     <body style="background-color: #efefd0;">
-        <a href=https://en.wikipedia.org/wiki/Carbon_filtering>Interesting info</a>
-        <Table>
-            <caption style="border-style: double;" >[the table Heading]</caption>
-            <tr>
-                <th>Ocupation</th>
-                <th>Health</th>
-                <th>Attack</th>
-            </tr>
-            <tr>
-                <td>warrior</td>
-                <td>150</td>
-                <td>25</td>
-            </tr>
-            <tr>
-                <td>Mage</td>
-                <td>70</td>
-                <td>50</td>
-            </tr>
-        </Table>
+        <p>Home to many species and creatures, Mabel is a festering colony of crazys and ocultists</p>
         
-        <form> 
-            <label for="username">enter username</label>
-            <input type="password" id="username">
-            <input type="submit" value="test">
-        </form>
-        
+        <div class="flex-container">
+        <div>
+            <img src="images/Portrait_Placeholder.png" alt="Picture of Elve" width=150>
+        </div>
+        <div>
+        <table class=stats>
+        <tr>
+        <th>Vitality </th> <th>Courage</th><th>strength</th><th>Intellect</th>
+        </tr>
+        <tr>
+            <td>Somewhat healthy</td><td>delusional</td><td>frail</td><td>better than most</td>
+        </tr>
+        </table>
+            <p>
+            <b>description:</b><br>
+            elves are the common scum you can find. Intelligent but short sighted, with a superiortiy complex built in their noggin.
+            </p>
+        </div>
+        </div>
     </body>
 </html>
