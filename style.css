@@ -1,37 +1,60 @@
-body{
-    color:brown;
-    font-family:Arial, Helvetica, sans-serif;
-    background-color: #efefd0;
-    background-image:
-    url(images/backdrop.jpg);
+@font-face {
+    font-family: myFont;
+    src: url(fonts/Society-Regular.otf);
+    font-weight: bold;
 }
 
-h1{
-    color:beige;
-    text-align-last:center;
+body {
+    color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #efefd0;
+    background-image: url(images/backdrop.jpg);
+}
+
+h1 {
+    font-family: myFont;
+    margin: 20;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: beige;
+    text-align-last: center;
     background-color: #e65f5c;
 }
 
-.flex-container{
-  display: flex
-}
-            
-.flex-container div{
-background-color: aliceblue
+h2 {
+    font-weight: bold;
 }
 
-.stats{
-text-align: center;
-border-collapse: collapse;
+.flex-container {
+    display: flex; /* flex boxes let me scale and organize my elements for more than one type of screen */
 }
-            
-.stats th,td{
-border: 1px solid brown;
-border-collapse: collapse;
+
+.flex-container div {
+    background-color: aliceblue;
+}
+
+/* Stat Table styl*/
+.stats {
+    margin: 4px;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.stats th {
+    background-color: #e65f5c;
+    color: #efefd0;
+}
+
+.stats th,
+td {
+    border: 3px solid brown;
+    border-collapse: collapse;
 }
 
 /* On screens that are 600px wide or less, make the columns stack on 
 top of each other instead of next to each other */
 @media (max-width: 631px) {
-.flex-container {flex-direction:column;}
+    .flex-container {
+        flex-direction: column;
+    }
 }
