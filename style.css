@@ -25,16 +25,19 @@ h2 {
     font-weight: bold;
 }
 
+
 .flex-container {
     display: flex; /* flex boxes let me scale and organize my elements for more than one type of screen */
 }
-
+.flex-container p {
+    padding: 4px;
+}
 .flex-container div {
     background-color: aliceblue;
 }
 
-/* Stat Table styl*/
-.stats {
+/* Stat Table style*/
+.stats{
     margin: 4px;
     text-align: center;
     border-collapse: collapse;
@@ -43,12 +46,23 @@ h2 {
 .stats th {
     background-color: #e65f5c;
     color: #efefd0;
-}
-
-.stats th,
-td {
     border: 3px solid brown;
     border-collapse: collapse;
+}
+
+.stats td {
+    border: 3px solid brown;
+    border-collapse: collapse;
+}
+
+.navbar{
+    background-color: #726953;
+    align-content: center;
+    text-align: center;
+}
+.navbar img {
+    width: 103px;
+    border-radius: 17%;
 }
 
 /* On screens that are 600px wide or less, make the columns stack on 
