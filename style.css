@@ -26,7 +26,9 @@ h2 {
 }
 
 .main{
-    background-color: rgba(240, 248, 255, 0.52)
+    background-color: rgba(240, 248, 255, 0.52);
+    justify-self: center;
+    width: 800px;
 }
 
 /* --------- Flex stuff -------*/
@@ -77,5 +79,8 @@ top of each other instead of next to each other */
 @media (max-width: 700px) {
     .flex-container {
         flex-direction: column;
+    }
+    .main{
+        width: fit-content
     }
 }
