@@ -161,10 +161,10 @@ top of each other instead of next to each other */
          text-align: center;
     }
     .main{
-        width: fit-content
+        width: fit-content;
     }
     
     .main{
-       vertical-align: middle;
+        margin: 14px;
     }
 }
