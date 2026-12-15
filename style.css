@@ -163,4 +163,8 @@ top of each other instead of next to each other */
     .main{
         width: fit-content
     }
+    
+    .main{
+       vertical-align: middle;
+    }
 }
