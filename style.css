@@ -88,7 +88,8 @@ img{
 .dropdown button{
     font-family: myFont;
     background-color: #e65f5c;
-    color: #efefd0
+    color: #efefd0;
+    cursor: pointer;
 }
 
 .dropdown-content {
