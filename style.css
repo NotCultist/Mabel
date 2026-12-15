@@ -3,7 +3,7 @@
     src: url(fonts/Society-Regular.otf);
     font-weight: bold;
 }
-@font-face{
+@font-face {
     font-family: strange;
     src: url(fonts/Super-Stranger.ttf);
     font-weight: bold;
@@ -14,38 +14,36 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #efefd0;
     background-image: url(images/Flower%20backdrop.jpg);
-    background-size:cover;
-    
-    
+    background-size: cover;
 }
 
-p{
+p {
     /*padding*/
     padding-left: 6px;
     padding-right: 6px;
 }
 
-.strange{
+.strange {
     font-family: strange;
     text-align: center;
     font-size: 35px;
     margin: -14px;
 }
 
-i{
+i {
     font-size: smaller;
-    color:rgba(25, 29, 50, 0.68)
+    color: rgba(25, 29, 50, 0.68);
 }
 
 h1 {
     font-family: myFont;
-    padding:1%;
+    padding: 1%;
     text-transform: uppercase;
     font-weight: bold;
     color: beige;
     text-align-last: center;
     background-color: #e65f5c;
-    
+
     /*radius*/
     border-top-left-radius: 33px;
     border-top-right-radius: 33px;
@@ -53,39 +51,37 @@ h1 {
 
 h2 {
     font-weight: bold;
-    
+
     /*padding*/
     padding-left: 6px;
     padding-right: 6px;
 }
 
-img{
-   
+img {
     /*padding*/
     padding-left: 6px;
     padding-right: 6px;
 }
 
-.main{
+.main {
     background-color: #ecc8ae;
     justify-self: center;
     width: 93vw;
-    
+
     /*radius*/
     border-top-left-radius: 33px;
     border-top-right-radius: 33px;
     border-bottom-left-radius: 33px;
     border-bottom-right-radius: 33px;
     padding-bottom: 23px;
-    
 }
 
 /* ---- dorpdown function ----*/
 .dropdown {
-  position: relative;
+    position: relative;
 }
 
-.dropdown button{
+.dropdown button {
     font-family: myFont;
     background-color: #e65f5c;
     color: #efefd0;
@@ -93,22 +89,22 @@ img{
 }
 
 .dropdown-content {
-  display: none;
-  position: absolute;
-  background-color: brown;
-  min-width: 19px;
-  padding: 10px 8px;
+    display: none;
+    border: 3px solid #e65f5c;
+    position: absolute;
+    background-color: brown;
+    min-width: 19px;
+    padding: 5px 5px;
 }
 /* --- end of dropdown ----*/
 
-
 .dropdown:hover .dropdown-content {
-  display: block;
+    display: block;
 }
 
 /* --------- Flex stuff -------*/
 .flex-container {
-    display: flex; /* flex boxes let me scale and organize my elements for more than one type of screen */
+    display: flex; /* flex boxes let me scale and organize my elements for diffrent types of screen */
 }
 .flex-container p {
     padding: 4px;
@@ -120,7 +116,7 @@ img{
 /* --------- end of flex -------*/
 
 /* Stat Table style*/
-.stats{
+.stats {
     margin: 5px;
     text-align: center;
     border-collapse: collapse;
@@ -141,30 +137,40 @@ img{
     border-collapse: collapse;
 }
 
-.navbar{
-    background-color: #726953;
-    align-content: center;
-    text-align: center;
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
 }
-.navbar img {
-    width: 103px;
-    border-radius: 17%;
+.navbar div {
+    padding: 2px;
+    font-size: 22px;
+    background-color: #e65f5c;
+    border-radius: 9%;
+    border: 6px solid brown;
 }
 
+.navbar a{
+    text-align: center;
+    font-family: myfont;
+    color: #efefd0;
+    text-decoration: none;
+}
+
+.navbar img {
+    width: 107px;
+    border-radius: 16%;
+}
 /* On screens that are 600px wide or less, make the columns stack on 
 top of each other instead of next to each other */
 @media (max-width: 700px) {
     .flex-container {
         flex-direction: column;
     }
-    .flex-container div{
-         text-align: center;
+    .flex-container div {
+        text-align: center;
     }
-    .main{
+    .main {
         width: fit-content;
-    }
-    
-    .main{
         margin: 14px;
     }
 }
