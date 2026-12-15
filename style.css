@@ -99,11 +99,12 @@ img{
   min-width: 19px;
   padding: 10px 8px;
 }
+/* --- end of dropdown ----*/
+
 
 .dropdown:hover .dropdown-content {
   display: block;
 }
-
 
 /* --------- Flex stuff -------*/
 .flex-container {
@@ -114,12 +115,13 @@ img{
 }
 .flex-container div {
     background-color: #ecc8ae;
+    margin-top: 12px;
 }
 /* --------- end of flex -------*/
 
 /* Stat Table style*/
 .stats{
-    margin: 4px;
+    margin: 5px;
     text-align: center;
     border-collapse: collapse;
 }
